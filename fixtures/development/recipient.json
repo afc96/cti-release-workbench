@@ -1,0 +1,63 @@
+{
+  "matcher": "visible-equality-v1",
+  "groups": {
+    "D01": {
+      "members": [
+        1,
+        2,
+        3
+      ],
+      "target": "host",
+      "prior_links": {
+        "blocking": [],
+        "correlation": []
+      }
+    },
+    "D02": {
+      "members": [
+        1,
+        2,
+        3
+      ],
+      "target": "host",
+      "prior_links": {
+        "blocking": [
+          [
+            1,
+            2
+          ]
+        ],
+        "correlation": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "D03": {
+      "members": [
+        1,
+        2,
+        3
+      ],
+      "target": "host",
+      "prior_links": {
+        "blocking": [],
+        "correlation": []
+      }
+    },
+    "D04": {
+      "members": [
+        1,
+        2,
+        3
+      ],
+      "target": "host",
+      "prior_links": {
+        "blocking": [],
+        "correlation": []
+      }
+    }
+  }
+}

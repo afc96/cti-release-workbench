@@ -1,0 +1,42 @@
+{
+  "revision": "development-2026-12-01-v1",
+  "split": "development",
+  "groups": [
+    {
+      "id": "D01",
+      "family": "phishing",
+      "template": "D01-authored-v1",
+      "provenance": "researcher-reviewable synthetic development fixture",
+      "source": "D01.json",
+      "sha256": "46f2a3f3c4ee312db419f22462473b27f863d0ae4e0306780747abfb45eaf3c4",
+      "objects": 10
+    },
+    {
+      "id": "D02",
+      "family": "credential abuse",
+      "template": "D02-authored-v1",
+      "provenance": "researcher-reviewable synthetic development fixture",
+      "source": "D02.json",
+      "sha256": "91ba67c17e8adc2240be626e1d456e57e5f1d274760abc72167e979aca5d65fe",
+      "objects": 10
+    },
+    {
+      "id": "D03",
+      "family": "malware activity",
+      "template": "D03-authored-v1",
+      "provenance": "researcher-reviewable synthetic development fixture",
+      "source": "D03.json",
+      "sha256": "480aa58a3c0e3df795a822aa5dfae8a551be15063591052157f8d3e372600ba7",
+      "objects": 10
+    },
+    {
+      "id": "D04",
+      "family": "malicious infrastructure",
+      "template": "D04-authored-v1",
+      "provenance": "researcher-reviewable synthetic development fixture",
+      "source": "D04.json",
+      "sha256": "553b0ad1a6080924d2360c35b9ed87014010d10da7dda8e66620f1261371b678",
+      "objects": 10
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+web/dist/
+research-output/
+evidence/*/
+.env
+.env.*
+*.key
+*.pem

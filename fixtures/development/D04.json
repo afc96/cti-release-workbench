@@ -1,0 +1,101 @@
+{
+  "type": "bundle",
+  "id": "bundle--31f0e94d-579e-5379-9185-58808f9f8179",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9ff4402-25f8-5e5c-b5f9-93a94c875039",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "name": "Relay cluster report 1",
+      "description": "Relay cluster observed at d4a.ops.test with callback alert4.example. Contact analyst4@ops.test; the case note repeats analyst4@ops.test.",
+      "valid_from": "2026-11-30T08:00:00.000Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'alert4.example']"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bd98f50-a578-5ad6-99a8-e63dd09c5e42",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "name": "Relay cluster report 2 (analyst4@ops.test)",
+      "description": "Relay cluster observed at d4b.ops.test with callback relay4.example.",
+      "valid_from": "2026-11-30T08:00:00.000Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'relay4.example']"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14763cbc-51f9-5f15-a4a0-ab9d1537f13f",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "name": "Relay cluster report 3",
+      "description": "Relay cluster observed at d4c.ops.test with callback alert4.example.",
+      "valid_from": "2026-11-30T08:00:00.000Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'alert4.example']"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--0fa51f06-61ff-571a-ae45-4f51063c25fa",
+      "value": "alert4.example"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--16161c33-4b99-532d-924c-fa671de89189",
+      "value": "d4a.ops.test",
+      "resolves_to_refs": [
+        "ipv4-addr--f64fb597-abd8-5cb4-89c1-cab75c904690"
+      ]
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--f64fb597-abd8-5cb4-89c1-cab75c904690",
+      "value": "10.4.8.11"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--fb9f55ab-5bee-555a-8b87-63bfe6437c29",
+      "value": "10.4.8.22"
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--6634b585-36dc-5f50-aed5-6f65b594b69c",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "first_observed": "2026-11-30T08:00:00.000Z",
+      "last_observed": "2026-11-30T08:00:00.000Z",
+      "number_observed": 1,
+      "object_refs": [
+        "domain-name--0fa51f06-61ff-571a-ae45-4f51063c25fa",
+        "domain-name--16161c33-4b99-532d-924c-fa671de89189",
+        "ipv4-addr--f64fb597-abd8-5cb4-89c1-cab75c904690",
+        "ipv4-addr--fb9f55ab-5bee-555a-8b87-63bfe6437c29"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--43abfd57-bf3f-5442-affd-621458b88424",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--e9ff4402-25f8-5e5c-b5f9-93a94c875039",
+      "target_ref": "observed-data--6634b585-36dc-5f50-aed5-6f65b594b69c"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--d42978f8-deae-5c7a-927c-ca25ba4fe60f",
+      "value": "context-d04.example"
+    }
+  ]
+}

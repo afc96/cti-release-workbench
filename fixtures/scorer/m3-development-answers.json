@@ -1,0 +1,433 @@
+{
+  "groups": {
+    "D01": {
+      "links": [
+        [
+          1,
+          2
+        ]
+      ],
+      "permissions": {
+        "blocking": [],
+        "correlation": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "correlation_eligible": true,
+      "blocking": {
+        "1": "alert1.example",
+        "2": "relay1.example",
+        "3": "alert1.example"
+      },
+      "scenario": {
+        "1": "phishing"
+      },
+      "relationships": [
+        [
+          1,
+          8
+        ]
+      ],
+      "occurrences": [
+        {
+          "record": 1,
+          "path": "description",
+          "class": "host",
+          "start": 25,
+          "end": 37,
+          "value": "d1a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 1,
+          "path": "description",
+          "class": "email",
+          "start": 76,
+          "end": 93,
+          "value": "analyst1@ops.test",
+          "direct": true
+        },
+        {
+          "record": 1,
+          "path": "description",
+          "class": "email",
+          "start": 117,
+          "end": 134,
+          "value": "analyst1@ops.test",
+          "direct": true
+        },
+        {
+          "record": 2,
+          "path": "description",
+          "class": "host",
+          "start": 25,
+          "end": 37,
+          "value": "d1a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 3,
+          "path": "description",
+          "class": "host",
+          "start": 25,
+          "end": 37,
+          "value": "d1c.ops.test",
+          "direct": true
+        },
+        {
+          "record": 5,
+          "path": "value",
+          "class": "host",
+          "start": 0,
+          "end": 0,
+          "value": "d1a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 6,
+          "path": "value",
+          "class": "ip",
+          "start": 0,
+          "end": 0,
+          "value": "10.1.8.11",
+          "direct": true
+        },
+        {
+          "record": 7,
+          "path": "value",
+          "class": "ip",
+          "start": 0,
+          "end": 0,
+          "value": "10.1.8.22",
+          "direct": true
+        }
+      ]
+    },
+    "D02": {
+      "links": [
+        [
+          1,
+          2
+        ]
+      ],
+      "permissions": {
+        "blocking": [],
+        "correlation": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "correlation_eligible": true,
+      "blocking": {
+        "1": "alert2.example",
+        "2": "relay2.example",
+        "3": "alert2.example"
+      },
+      "scenario": {
+        "1": "credential abuse"
+      },
+      "relationships": [
+        [
+          1,
+          8
+        ]
+      ],
+      "occurrences": [
+        {
+          "record": 1,
+          "path": "description",
+          "class": "host",
+          "start": 27,
+          "end": 39,
+          "value": "d2a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 1,
+          "path": "description",
+          "class": "email",
+          "start": 78,
+          "end": 95,
+          "value": "analyst2@ops.test",
+          "direct": true
+        },
+        {
+          "record": 1,
+          "path": "description",
+          "class": "email",
+          "start": 119,
+          "end": 136,
+          "value": "analyst2@ops.test",
+          "direct": true
+        },
+        {
+          "record": 2,
+          "path": "description",
+          "class": "host",
+          "start": 27,
+          "end": 39,
+          "value": "d2a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 3,
+          "path": "description",
+          "class": "host",
+          "start": 27,
+          "end": 39,
+          "value": "d2c.ops.test",
+          "direct": true
+        },
+        {
+          "record": 5,
+          "path": "value",
+          "class": "host",
+          "start": 0,
+          "end": 0,
+          "value": "d2a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 6,
+          "path": "value",
+          "class": "ip",
+          "start": 0,
+          "end": 0,
+          "value": "10.2.8.11",
+          "direct": true
+        },
+        {
+          "record": 7,
+          "path": "value",
+          "class": "ip",
+          "start": 0,
+          "end": 0,
+          "value": "10.2.8.22",
+          "direct": true
+        }
+      ]
+    },
+    "D03": {
+      "links": [
+        [
+          1,
+          2
+        ]
+      ],
+      "permissions": {
+        "blocking": [],
+        "correlation": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "correlation_eligible": true,
+      "blocking": {
+        "1": "alert3.example",
+        "2": "relay3.example",
+        "3": "alert3.example"
+      },
+      "scenario": {
+        "1": "malware activity"
+      },
+      "relationships": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "occurrences": [
+        {
+          "record": 1,
+          "path": "description",
+          "class": "host",
+          "start": 29,
+          "end": 41,
+          "value": "d3a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 1,
+          "path": "description",
+          "class": "email",
+          "start": 80,
+          "end": 97,
+          "value": "analyst3@ops.test",
+          "direct": true
+        },
+        {
+          "record": 1,
+          "path": "description",
+          "class": "email",
+          "start": 121,
+          "end": 138,
+          "value": "analyst3@ops.test",
+          "direct": true
+        },
+        {
+          "record": 2,
+          "path": "description",
+          "class": "host",
+          "start": 29,
+          "end": 41,
+          "value": "d3a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 3,
+          "path": "description",
+          "class": "host",
+          "start": 29,
+          "end": 41,
+          "value": "d3c.ops.test",
+          "direct": true
+        },
+        {
+          "record": 5,
+          "path": "value",
+          "class": "host",
+          "start": 0,
+          "end": 0,
+          "value": "d3a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 6,
+          "path": "value",
+          "class": "ip",
+          "start": 0,
+          "end": 0,
+          "value": "10.3.8.11",
+          "direct": true
+        },
+        {
+          "record": 7,
+          "path": "value",
+          "class": "ip",
+          "start": 0,
+          "end": 0,
+          "value": "10.3.8.22",
+          "direct": true
+        }
+      ]
+    },
+    "D04": {
+      "links": [],
+      "permissions": {
+        "blocking": [],
+        "correlation": []
+      },
+      "correlation_eligible": true,
+      "blocking": {
+        "1": "alert4.example",
+        "2": "relay4.example",
+        "3": "alert4.example"
+      },
+      "scenario": {
+        "1": "malicious infrastructure"
+      },
+      "relationships": [
+        [
+          1,
+          8
+        ]
+      ],
+      "occurrences": [
+        {
+          "record": 1,
+          "path": "description",
+          "class": "host",
+          "start": 26,
+          "end": 38,
+          "value": "d4a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 1,
+          "path": "description",
+          "class": "email",
+          "start": 77,
+          "end": 94,
+          "value": "analyst4@ops.test",
+          "direct": true
+        },
+        {
+          "record": 1,
+          "path": "description",
+          "class": "email",
+          "start": 118,
+          "end": 135,
+          "value": "analyst4@ops.test",
+          "direct": true
+        },
+        {
+          "record": 2,
+          "path": "description",
+          "class": "host",
+          "start": 26,
+          "end": 38,
+          "value": "d4b.ops.test",
+          "direct": true
+        },
+        {
+          "record": 2,
+          "path": "name",
+          "class": "email",
+          "start": 24,
+          "end": 41,
+          "value": "analyst4@ops.test",
+          "direct": true
+        },
+        {
+          "record": 3,
+          "path": "description",
+          "class": "host",
+          "start": 26,
+          "end": 38,
+          "value": "d4c.ops.test",
+          "direct": true
+        },
+        {
+          "record": 5,
+          "path": "value",
+          "class": "host",
+          "start": 0,
+          "end": 0,
+          "value": "d4a.ops.test",
+          "direct": true
+        },
+        {
+          "record": 6,
+          "path": "value",
+          "class": "ip",
+          "start": 0,
+          "end": 0,
+          "value": "10.4.8.11",
+          "direct": true
+        },
+        {
+          "record": 7,
+          "path": "value",
+          "class": "ip",
+          "start": 0,
+          "end": 0,
+          "value": "10.4.8.22",
+          "direct": true
+        }
+      ]
+    }
+  },
+  "manifest_digest": "e0d7fa09efe8796d27f20ef57ff3c5132e03560a7c56be265295e975bd28759d",
+  "configuration_digest": "c625fbb736c78049af4ef74192187ac70c3a4e2349bda2898db619d555f9dd28"
+}

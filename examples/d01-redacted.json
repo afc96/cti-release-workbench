@@ -1,0 +1,22 @@
+{
+  "id": "bundle--04216711-b425-546d-9991-1c01dcc0c3f2",
+  "objects": [
+    {
+      "created": "2026-12-01T00:00:00.000Z",
+      "description": "Sensor [redacted] observed a callback to amber.example. The triage note also names [redacted].",
+      "id": "indicator--1c678467-b0c4-505c-aa62-8a7d1bcfc91d",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "Phishing callback",
+      "pattern": "[domain-name:value = 'amber.example']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-11-30T08:00:00.000Z"
+    }
+  ],
+  "type": "bundle"
+}

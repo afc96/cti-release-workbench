@@ -1,0 +1,104 @@
+{
+  "type": "bundle",
+  "id": "bundle--ed9bb22d-6283-5488-a927-d2e42d89a08e",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9495c8d1-625f-5ccc-a435-725bdf0056e5",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "name": "Implant callback report 1",
+      "description": "Implant callback observed at d3a.ops.test with callback alert3.example. Contact analyst3@ops.test; the case note repeats analyst3@ops.test.",
+      "valid_from": "2026-11-30T08:00:00.000Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'alert3.example']"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--34ba6ce9-6491-5e81-bac8-7d53a2937969",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "name": "Implant callback report 2",
+      "description": "Implant callback observed at d3a.ops.test with callback relay3.example.",
+      "valid_from": "2026-11-30T08:00:00.000Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'relay3.example']"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d04fd28f-4b7f-5adb-ba31-c74103622825",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "name": "Implant callback report 3",
+      "description": "Implant callback observed at d3c.ops.test with callback alert3.example.",
+      "valid_from": "2026-11-30T08:00:00.000Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'alert3.example']"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--d008b911-7d1c-56d3-8a2c-d3295f9396bc",
+      "value": "alert3.example"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--4e1a6aa9-7049-52fe-aa0f-0c6789c9fa83",
+      "value": "d3a.ops.test",
+      "resolves_to_refs": [
+        "ipv4-addr--75c3d7c7-8a19-57da-a3c8-3e77ed2e038d"
+      ]
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--75c3d7c7-8a19-57da-a3c8-3e77ed2e038d",
+      "value": "10.3.8.11"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--90bb3100-1cbc-55f6-bb3f-c3649de4eb7c",
+      "value": "10.3.8.22"
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--59310176-9d60-5713-b886-a9eed621ca09",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "first_observed": "2026-11-30T08:00:00.000Z",
+      "last_observed": "2026-11-30T08:00:00.000Z",
+      "number_observed": 1,
+      "object_refs": [
+        "domain-name--4e1a6aa9-7049-52fe-aa0f-0c6789c9fa83",
+        "ipv4-addr--75c3d7c7-8a19-57da-a3c8-3e77ed2e038d",
+        "ipv4-addr--90bb3100-1cbc-55f6-bb3f-c3649de4eb7c"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0aac9e5b-086a-5f41-a133-2e080b21be27",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--9495c8d1-625f-5ccc-a435-725bdf0056e5",
+      "target_ref": "observed-data--59310176-9d60-5713-b886-a9eed621ca09"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0ae5ba33-1fff-5c22-b84a-4a753dcfcf59",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--34ba6ce9-6491-5e81-bac8-7d53a2937969",
+      "target_ref": "observed-data--59310176-9d60-5713-b886-a9eed621ca09"
+    }
+  ]
+}

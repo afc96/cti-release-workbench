@@ -1,0 +1,101 @@
+{
+  "type": "bundle",
+  "id": "bundle--b09777a3-735a-5af4-b822-7bb8c24f978e",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--470e393d-a4d3-5d10-bb5d-b3896ee36c7a",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "name": "Password spray report 1",
+      "description": "Password spray observed at d2a.ops.test with callback alert2.example. Contact analyst2@ops.test; the case note repeats analyst2@ops.test.",
+      "valid_from": "2026-11-30T08:00:00.000Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'alert2.example']"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3eb39b23-e42b-5401-805e-5c5a12ff3f7b",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "name": "Password spray report 2",
+      "description": "Password spray observed at d2a.ops.test with callback relay2.example.",
+      "valid_from": "2026-11-30T08:00:00.000Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'relay2.example']"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49b0c407-74bb-524f-a183-d047617dfcb1",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "name": "Password spray report 3",
+      "description": "Password spray observed at d2c.ops.test with callback alert2.example.",
+      "valid_from": "2026-11-30T08:00:00.000Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'alert2.example']"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--5f856b0c-a47a-559b-9c08-c798a8d4275d",
+      "value": "alert2.example"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--e26dd7b7-866d-5d44-8e34-c782c20af666",
+      "value": "d2a.ops.test",
+      "resolves_to_refs": [
+        "ipv4-addr--6fdab380-28a7-5afd-9b3f-0b15b1f481fd"
+      ]
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--6fdab380-28a7-5afd-9b3f-0b15b1f481fd",
+      "value": "10.2.8.11"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--e5ed0e81-f5ca-5b04-8238-4be0e9bb0f2c",
+      "value": "10.2.8.22"
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--3d49f645-d924-57fe-ae09-5779f6c71704",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "first_observed": "2026-11-30T08:00:00.000Z",
+      "last_observed": "2026-11-30T08:00:00.000Z",
+      "number_observed": 1,
+      "object_refs": [
+        "domain-name--5f856b0c-a47a-559b-9c08-c798a8d4275d",
+        "domain-name--e26dd7b7-866d-5d44-8e34-c782c20af666",
+        "ipv4-addr--6fdab380-28a7-5afd-9b3f-0b15b1f481fd",
+        "ipv4-addr--e5ed0e81-f5ca-5b04-8238-4be0e9bb0f2c"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--145eb84e-5999-5a8d-a086-3c7ccc49b6b5",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--470e393d-a4d3-5d10-bb5d-b3896ee36c7a",
+      "target_ref": "observed-data--3d49f645-d924-57fe-ae09-5779f6c71704"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--8988bda4-39df-58d9-910f-356629ce2ecc",
+      "value": "context-d02.example"
+    }
+  ]
+}

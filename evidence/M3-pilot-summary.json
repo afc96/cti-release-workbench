@@ -1,0 +1,1408 @@
+{
+  "answer_digest": "e854b95f4fd4202db255eea007f785bfe56afb3126267b682203f4cf16cb2b15",
+  "conditions": {
+    "C0": {
+      "conformance": {
+        "denominator": 40,
+        "numerator": 40,
+        "rate": 1.0
+      },
+      "delivery": {
+        "denominator": 40,
+        "numerator": 40,
+        "rate": 1.0
+      },
+      "detector_precision": {
+        "denominator": 32,
+        "numerator": 32,
+        "rate": 1.0
+      },
+      "detector_recall": {
+        "denominator": 33,
+        "numerator": 32,
+        "rate": 0.9696969696969697
+      },
+      "exact_exposure": {
+        "denominator": 29,
+        "numerator": 29,
+        "rate": 1.0
+      },
+      "failures": {},
+      "groups": 4,
+      "linkage": {
+        "blocking": {
+          "additional_false_links": {
+            "denominator": 9,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "additional_true_links": {
+            "denominator": 2,
+            "numerator": 2,
+            "rate": 1.0
+          },
+          "conditional_true_links": {
+            "denominator": 2,
+            "numerator": 2,
+            "rate": 1.0
+          },
+          "eligible_pair_coverage": {
+            "denominator": 2,
+            "numerator": 2,
+            "rate": 1.0
+          },
+          "target_attributed_links": {
+            "denominator": 2,
+            "numerator": 1,
+            "rate": 0.5
+          }
+        },
+        "correlation": {
+          "additional_false_links": {
+            "denominator": 9,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "additional_true_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "conditional_true_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "eligible_pair_coverage": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "target_attributed_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          }
+        }
+      },
+      "tasks": {
+        "blocking": {
+          "before_gate": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          }
+        },
+        "correlation": {
+          "before_gate": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 3,
+            "numerator": 3,
+            "rate": 1.0
+          }
+        },
+        "relationships": {
+          "before_gate": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          }
+        },
+        "scenario": {
+          "before_gate": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          }
+        }
+      },
+      "timing": {
+        "end_to_end_ns": {
+          "count": 40,
+          "iqr_ns": 1636719.0,
+          "median_ns": 28659740.0,
+          "p95_ns": 30711620
+        },
+        "failure_ns": {
+          "count": 0,
+          "iqr_ns": null,
+          "median_ns": null,
+          "p95_ns": null
+        },
+        "intake_ns": {
+          "count": 40,
+          "iqr_ns": 1635568.75,
+          "median_ns": 28650763.5,
+          "p95_ns": 30701150
+        },
+        "transform_ns": {
+          "count": 40,
+          "iqr_ns": 979.0,
+          "median_ns": 8481.5,
+          "p95_ns": 9737
+        },
+        "validation_ns": {
+          "count": 40,
+          "iqr_ns": 82.5,
+          "median_ns": 733.5,
+          "p95_ns": 977
+        }
+      },
+      "timing_by_group": {
+        "D01": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 596906.0,
+            "median_ns": 28017965.5,
+            "p95_ns": 29373937
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 597124.75,
+            "median_ns": 28009221.5,
+            "p95_ns": 29364672
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 617.75,
+            "median_ns": 7962.5,
+            "p95_ns": 9737
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 108.25,
+            "median_ns": 706.0,
+            "p95_ns": 977
+          }
+        },
+        "D02": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 928546.5,
+            "median_ns": 28382575.5,
+            "p95_ns": 33053802
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 928534.5,
+            "median_ns": 28373683.5,
+            "p95_ns": 33040144
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 571.0,
+            "median_ns": 8031.5,
+            "p95_ns": 12417
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 163.5,
+            "median_ns": 732.0,
+            "p95_ns": 1241
+          }
+        },
+        "D03": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 672386.5,
+            "median_ns": 29906952.5,
+            "p95_ns": 31702744
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 673355.0,
+            "median_ns": 29897867.0,
+            "p95_ns": 31693445
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 714.0,
+            "median_ns": 8744.0,
+            "p95_ns": 9742
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 38.0,
+            "median_ns": 730.5,
+            "p95_ns": 1019
+          }
+        },
+        "D04": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 1137353.0,
+            "median_ns": 28574031.0,
+            "p95_ns": 29664339
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 1137114.0,
+            "median_ns": 28564707.5,
+            "p95_ns": 29654370
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 269.75,
+            "median_ns": 8830.5,
+            "p95_ns": 9233
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 26.5,
+            "median_ns": 755.5,
+            "p95_ns": 850
+          }
+        }
+      },
+      "unchanged_direct_values": 29
+    },
+    "C1": {
+      "conformance": {
+        "denominator": 40,
+        "numerator": 21,
+        "rate": 0.525
+      },
+      "delivery": {
+        "denominator": 40,
+        "numerator": 21,
+        "rate": 0.525
+      },
+      "detector_precision": {
+        "denominator": 32,
+        "numerator": 32,
+        "rate": 1.0
+      },
+      "detector_recall": {
+        "denominator": 33,
+        "numerator": 32,
+        "rate": 0.9696969696969697
+      },
+      "exact_exposure": {
+        "denominator": 13,
+        "numerator": 2,
+        "rate": 0.15384615384615385
+      },
+      "failures": {
+        "REQUIRED_REFERENCE": 10,
+        "TARGET_REMOVED": 9
+      },
+      "groups": 4,
+      "linkage": {
+        "blocking": {
+          "additional_false_links": {
+            "denominator": 9,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "additional_true_links": {
+            "denominator": 2,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "conditional_true_links": {
+            "denominator": 1,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "eligible_pair_coverage": {
+            "denominator": 2,
+            "numerator": 1,
+            "rate": 0.5
+          },
+          "target_attributed_links": {
+            "denominator": 2,
+            "numerator": 0,
+            "rate": 0.0
+          }
+        },
+        "correlation": {
+          "additional_false_links": {
+            "denominator": 9,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "additional_true_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "conditional_true_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "eligible_pair_coverage": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "target_attributed_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          }
+        }
+      },
+      "tasks": {
+        "blocking": {
+          "before_gate": {
+            "denominator": 12,
+            "numerator": 9,
+            "rate": 0.75
+          },
+          "conditional": {
+            "denominator": 9,
+            "numerator": 9,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 12,
+            "numerator": 9,
+            "rate": 0.75
+          },
+          "utility_retention": {
+            "denominator": 12,
+            "numerator": 9,
+            "rate": 0.75
+          }
+        },
+        "correlation": {
+          "before_gate": {
+            "denominator": 4,
+            "numerator": 2,
+            "rate": 0.5
+          },
+          "conditional": {
+            "denominator": 3,
+            "numerator": 2,
+            "rate": 0.6666666666666666
+          },
+          "planned": {
+            "denominator": 4,
+            "numerator": 2,
+            "rate": 0.5
+          },
+          "utility_retention": {
+            "denominator": 3,
+            "numerator": 1,
+            "rate": 0.3333333333333333
+          }
+        },
+        "relationships": {
+          "before_gate": {
+            "denominator": 5,
+            "numerator": 3,
+            "rate": 0.6
+          },
+          "conditional": {
+            "denominator": 3,
+            "numerator": 3,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 5,
+            "numerator": 3,
+            "rate": 0.6
+          },
+          "utility_retention": {
+            "denominator": 5,
+            "numerator": 3,
+            "rate": 0.6
+          }
+        },
+        "scenario": {
+          "before_gate": {
+            "denominator": 4,
+            "numerator": 3,
+            "rate": 0.75
+          },
+          "conditional": {
+            "denominator": 3,
+            "numerator": 3,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 4,
+            "numerator": 3,
+            "rate": 0.75
+          },
+          "utility_retention": {
+            "denominator": 4,
+            "numerator": 3,
+            "rate": 0.75
+          }
+        }
+      },
+      "timing": {
+        "end_to_end_ns": {
+          "count": 30,
+          "iqr_ns": 1596740.25,
+          "median_ns": 52503158.5,
+          "p95_ns": 54570390
+        },
+        "failure_ns": {
+          "count": 10,
+          "iqr_ns": 1172142.75,
+          "median_ns": 29820099.0,
+          "p95_ns": 33432269
+        },
+        "intake_ns": {
+          "count": 40,
+          "iqr_ns": 1564678.25,
+          "median_ns": 28895639.0,
+          "p95_ns": 30638822
+        },
+        "transform_ns": {
+          "count": 30,
+          "iqr_ns": 43933.75,
+          "median_ns": 533542.0,
+          "p95_ns": 695295
+        },
+        "validation_ns": {
+          "count": 30,
+          "iqr_ns": 926954.75,
+          "median_ns": 23271378.5,
+          "p95_ns": 24743417
+        }
+      },
+      "timing_by_group": {
+        "D01": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 1225932.5,
+            "median_ns": 52141870.5,
+            "p95_ns": 53970577
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 870097.0,
+            "median_ns": 28158841.5,
+            "p95_ns": 29207670
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 52148.75,
+            "median_ns": 541199.0,
+            "p95_ns": 695295
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 588150.25,
+            "median_ns": 23380451.0,
+            "p95_ns": 24598084
+          }
+        },
+        "D02": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 1286938.75,
+            "median_ns": 53035154.5,
+            "p95_ns": 55464161
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 1155964.5,
+            "median_ns": 29025980.0,
+            "p95_ns": 30182404
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 41765.25,
+            "median_ns": 532852.5,
+            "p95_ns": 578721
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 1087531.0,
+            "median_ns": 23529318.5,
+            "p95_ns": 25078192
+          }
+        },
+        "D03": {
+          "end_to_end_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "failure_ns": {
+            "count": 10,
+            "iqr_ns": 1172142.75,
+            "median_ns": 29820099.0,
+            "p95_ns": 33432269
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 1169679.0,
+            "median_ns": 29599039.5,
+            "p95_ns": 33196772
+          },
+          "transform_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "validation_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          }
+        },
+        "D04": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 1499413.25,
+            "median_ns": 52245908.5,
+            "p95_ns": 54570390
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 1181591.5,
+            "median_ns": 27998819.0,
+            "p95_ns": 30516059
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 19164.5,
+            "median_ns": 518641.5,
+            "p95_ns": 748839
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 608545.5,
+            "median_ns": 22879223.0,
+            "p95_ns": 24550438
+          }
+        }
+      },
+      "unchanged_direct_values": 2
+    },
+    "C2": {
+      "conformance": {
+        "denominator": 40,
+        "numerator": 40,
+        "rate": 1.0
+      },
+      "delivery": {
+        "denominator": 40,
+        "numerator": 40,
+        "rate": 1.0
+      },
+      "detector_precision": {
+        "denominator": 32,
+        "numerator": 32,
+        "rate": 1.0
+      },
+      "detector_recall": {
+        "denominator": 33,
+        "numerator": 32,
+        "rate": 0.9696969696969697
+      },
+      "exact_exposure": {
+        "denominator": 29,
+        "numerator": 2,
+        "rate": 0.06896551724137931
+      },
+      "failures": {},
+      "groups": 4,
+      "linkage": {
+        "blocking": {
+          "additional_false_links": {
+            "denominator": 9,
+            "numerator": 9,
+            "rate": 1.0
+          },
+          "additional_true_links": {
+            "denominator": 2,
+            "numerator": 2,
+            "rate": 1.0
+          },
+          "conditional_true_links": {
+            "denominator": 2,
+            "numerator": 2,
+            "rate": 1.0
+          },
+          "eligible_pair_coverage": {
+            "denominator": 2,
+            "numerator": 2,
+            "rate": 1.0
+          },
+          "target_attributed_links": {
+            "denominator": 2,
+            "numerator": 1,
+            "rate": 0.5
+          }
+        },
+        "correlation": {
+          "additional_false_links": {
+            "denominator": 9,
+            "numerator": 9,
+            "rate": 1.0
+          },
+          "additional_true_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "conditional_true_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "eligible_pair_coverage": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "target_attributed_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          }
+        }
+      },
+      "tasks": {
+        "blocking": {
+          "before_gate": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          }
+        },
+        "correlation": {
+          "before_gate": {
+            "denominator": 4,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "conditional": {
+            "denominator": 4,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "planned": {
+            "denominator": 4,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "utility_retention": {
+            "denominator": 3,
+            "numerator": 3,
+            "rate": 1.0
+          }
+        },
+        "relationships": {
+          "before_gate": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          }
+        },
+        "scenario": {
+          "before_gate": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          }
+        }
+      },
+      "timing": {
+        "end_to_end_ns": {
+          "count": 40,
+          "iqr_ns": 2443404.0,
+          "median_ns": 58919855.0,
+          "p95_ns": 61608379
+        },
+        "failure_ns": {
+          "count": 0,
+          "iqr_ns": null,
+          "median_ns": null,
+          "p95_ns": null
+        },
+        "intake_ns": {
+          "count": 40,
+          "iqr_ns": 1301933.75,
+          "median_ns": 28940844.5,
+          "p95_ns": 30545747
+        },
+        "transform_ns": {
+          "count": 40,
+          "iqr_ns": 22270.5,
+          "median_ns": 637254.0,
+          "p95_ns": 739925
+        },
+        "validation_ns": {
+          "count": 40,
+          "iqr_ns": 1294704.75,
+          "median_ns": 28951697.0,
+          "p95_ns": 30320066
+        }
+      },
+      "timing_by_group": {
+        "D01": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 1634653.75,
+            "median_ns": 58914098.0,
+            "p95_ns": 60300049
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 570562.5,
+            "median_ns": 28748355.5,
+            "p95_ns": 29631801
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 12528.25,
+            "median_ns": 641337.5,
+            "p95_ns": 786953
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 1279355.25,
+            "median_ns": 29265778.5,
+            "p95_ns": 30320066
+          }
+        },
+        "D02": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 1068908.75,
+            "median_ns": 57329453.0,
+            "p95_ns": 59512497
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 743847.25,
+            "median_ns": 28665737.0,
+            "p95_ns": 30323137
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 18427.5,
+            "median_ns": 626581.0,
+            "p95_ns": 693404
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 743148.5,
+            "median_ns": 28498729.0,
+            "p95_ns": 29331048
+          }
+        },
+        "D03": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 1754576.0,
+            "median_ns": 60618788.5,
+            "p95_ns": 63113615
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 848108.0,
+            "median_ns": 29984691.5,
+            "p95_ns": 31004169
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 9100.5,
+            "median_ns": 641011.5,
+            "p95_ns": 794793
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 856537.25,
+            "median_ns": 29850431.5,
+            "p95_ns": 33406342
+          }
+        },
+        "D04": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 2667147.5,
+            "median_ns": 58025451.5,
+            "p95_ns": 59833543
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 1469695.25,
+            "median_ns": 28875440.5,
+            "p95_ns": 30447066
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 70795.25,
+            "median_ns": 623381.0,
+            "p95_ns": 739925
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 1405688.5,
+            "median_ns": 28207205.5,
+            "p95_ns": 29968101
+          }
+        }
+      },
+      "unchanged_direct_values": 2
+    },
+    "C3": {
+      "conformance": {
+        "denominator": 40,
+        "numerator": 40,
+        "rate": 1.0
+      },
+      "delivery": {
+        "denominator": 40,
+        "numerator": 40,
+        "rate": 1.0
+      },
+      "detector_precision": {
+        "denominator": 32,
+        "numerator": 32,
+        "rate": 1.0
+      },
+      "detector_recall": {
+        "denominator": 33,
+        "numerator": 32,
+        "rate": 0.9696969696969697
+      },
+      "exact_exposure": {
+        "denominator": 29,
+        "numerator": 2,
+        "rate": 0.06896551724137931
+      },
+      "failures": {},
+      "groups": 4,
+      "linkage": {
+        "blocking": {
+          "additional_false_links": {
+            "denominator": 9,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "additional_true_links": {
+            "denominator": 2,
+            "numerator": 2,
+            "rate": 1.0
+          },
+          "conditional_true_links": {
+            "denominator": 2,
+            "numerator": 2,
+            "rate": 1.0
+          },
+          "eligible_pair_coverage": {
+            "denominator": 2,
+            "numerator": 2,
+            "rate": 1.0
+          },
+          "target_attributed_links": {
+            "denominator": 2,
+            "numerator": 1,
+            "rate": 0.5
+          }
+        },
+        "correlation": {
+          "additional_false_links": {
+            "denominator": 9,
+            "numerator": 0,
+            "rate": 0.0
+          },
+          "additional_true_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "conditional_true_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "eligible_pair_coverage": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          },
+          "target_attributed_links": {
+            "denominator": 0,
+            "numerator": 0,
+            "rate": null
+          }
+        }
+      },
+      "tasks": {
+        "blocking": {
+          "before_gate": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 12,
+            "numerator": 12,
+            "rate": 1.0
+          }
+        },
+        "correlation": {
+          "before_gate": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 3,
+            "numerator": 3,
+            "rate": 1.0
+          }
+        },
+        "relationships": {
+          "before_gate": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 5,
+            "numerator": 5,
+            "rate": 1.0
+          }
+        },
+        "scenario": {
+          "before_gate": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "conditional": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "planned": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          },
+          "utility_retention": {
+            "denominator": 4,
+            "numerator": 4,
+            "rate": 1.0
+          }
+        }
+      },
+      "timing": {
+        "end_to_end_ns": {
+          "count": 40,
+          "iqr_ns": 2327593.25,
+          "median_ns": 58067256.0,
+          "p95_ns": 62281794
+        },
+        "failure_ns": {
+          "count": 0,
+          "iqr_ns": null,
+          "median_ns": null,
+          "p95_ns": null
+        },
+        "intake_ns": {
+          "count": 40,
+          "iqr_ns": 1193111.25,
+          "median_ns": 28672012.0,
+          "p95_ns": 30827065
+        },
+        "transform_ns": {
+          "count": 40,
+          "iqr_ns": 30949.5,
+          "median_ns": 897126.5,
+          "p95_ns": 1014714
+        },
+        "validation_ns": {
+          "count": 40,
+          "iqr_ns": 1420598.5,
+          "median_ns": 28400345.5,
+          "p95_ns": 31225722
+        }
+      },
+      "timing_by_group": {
+        "D01": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 1076575.0,
+            "median_ns": 57949999.5,
+            "p95_ns": 59961441
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 611702.0,
+            "median_ns": 28626147.0,
+            "p95_ns": 30827065
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 32205.5,
+            "median_ns": 892204.5,
+            "p95_ns": 1014714
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 595234.75,
+            "median_ns": 28279263.0,
+            "p95_ns": 29004960
+          }
+        },
+        "D02": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 451935.75,
+            "median_ns": 57825101.0,
+            "p95_ns": 60016327
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 792681.0,
+            "median_ns": 28672012.0,
+            "p95_ns": 29395276
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 55267.25,
+            "median_ns": 894572.5,
+            "p95_ns": 1519001
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 939487.75,
+            "median_ns": 28177434.5,
+            "p95_ns": 29739425
+          }
+        },
+        "D03": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 1834218.0,
+            "median_ns": 61198793.0,
+            "p95_ns": 63280666
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 588263.5,
+            "median_ns": 29592351.5,
+            "p95_ns": 31338376
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 14458.0,
+            "median_ns": 908829.5,
+            "p95_ns": 1010924
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 977633.75,
+            "median_ns": 30222338.5,
+            "p95_ns": 32658695
+          }
+        },
+        "D04": {
+          "end_to_end_ns": {
+            "count": 10,
+            "iqr_ns": 1161880.25,
+            "median_ns": 57164183.5,
+            "p95_ns": 58967602
+          },
+          "failure_ns": {
+            "count": 0,
+            "iqr_ns": null,
+            "median_ns": null,
+            "p95_ns": null
+          },
+          "intake_ns": {
+            "count": 10,
+            "iqr_ns": 426223.5,
+            "median_ns": 28147375.5,
+            "p95_ns": 29339194
+          },
+          "transform_ns": {
+            "count": 10,
+            "iqr_ns": 61239.5,
+            "median_ns": 895731.0,
+            "p95_ns": 965402
+          },
+          "validation_ns": {
+            "count": 10,
+            "iqr_ns": 690910.0,
+            "median_ns": 28212112.0,
+            "p95_ns": 30191507
+          }
+        }
+      },
+      "unchanged_direct_values": 2
+    }
+  },
+  "contrasts": [
+    {
+      "contrast": "C3 \u2212 C1",
+      "difference": 1.0,
+      "groups": 2,
+      "interval_95": [
+        1.0,
+        1.0
+      ],
+      "metric": "blocking_disclosure"
+    },
+    {
+      "contrast": "C2 \u2212 C3",
+      "difference": -1.0,
+      "groups": 4,
+      "interval_95": [
+        -1.0,
+        -1.0
+      ],
+      "metric": "correlation_success"
+    }
+  ],
+  "counts": {
+    "groups": 4,
+    "objects": 40,
+    "timings": 160,
+    "trials": 160
+  },
+  "non_timing_replay": {
+    "cases": "bfdff117feb1e121644685b562084c134e9404db325dd64ccae4eec5cd0581ee",
+    "predictions": "eec1cccb29e7ed0a3ebd27cffa32b49e84156436eb31b45528d51bd2b0ee956c",
+    "trials": "e452d8988c45da769550667bd9fc0500b6bf0b03914bfb7938150c4ead024a05"
+  },
+  "prediction_digest": "eec1cccb29e7ed0a3ebd27cffa32b49e84156436eb31b45528d51bd2b0ee956c",
+  "run": {
+    "clock": "perf_counter_ns",
+    "machine": "x86_64",
+    "manifest_digest": "e0d7fa09efe8796d27f20ef57ff3c5132e03560a7c56be265295e975bd28759d",
+    "platform": "macOS-15.8.3-x86_64-i386-64bit-Mach-O",
+    "python": "3.13.18",
+    "repetitions": 10,
+    "requirements_digest": "b08134298bec8be979a16ab624d1e68fb8d003ef143564f24d7ac1c4c1474e55",
+    "runner": "development-pilot-v1",
+    "seed": 20261201,
+    "warmups_per_group_condition": 1
+  },
+  "split": "development",
+  "timing_unit": "whole bundle with validation and reference context"
+}

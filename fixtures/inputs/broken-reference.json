@@ -1,0 +1,17 @@
+{
+  "type": "bundle",
+  "id": "bundle--a75047f1-dadb-47d4-813b-db98f45f3356",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4163ba98-80f2-4a37-a1a6-55dc06db5f2c",
+      "created_by_ref": "identity--15b8d70c-696d-48df-ac9a-61f86e64d9df",
+      "created": "2026-11-30T08:00:00.000Z",
+      "modified": "2026-11-30T08:00:00.000Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'amber.example']",
+      "valid_from": "2026-11-30T08:00:00.000Z"
+    }
+  ]
+}
