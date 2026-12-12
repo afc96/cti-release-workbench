@@ -4,6 +4,14 @@ An analyst preparing a threat report for a partner has two decisions to make. Wh
 
 This Python research prototype explores a **field- and task-specific method for choosing a sanitisation strategy**. An analyst declares the recipient, release scope and intended task, previews the changes to a synthetic STIX 2.1 bundle, and approves the exact bytes to export. A separate research workflow compares the strategies on the same inputs.
 
+![Synthetic D01 preview showing two workstation names redacted while the blocking domain remains available](examples/release-preview.png)
+
+**Reading the preview.** The partner only needs to block a domain. The original and candidate columns show both mentions of the workstation removed, while `amber.example` remains available. No real incident data appears in this example.
+
+**Why the task matters.** A repeated token lets a partner tell that two reports involve the same workstation. The [release policy test](tests/test_conditions.py#L76-L88) checks that the workbench withholds that link for blocking and permits it for same-host correlation. It also checks that changing the recipient or release scope changes the token.
+
+[Verification runs](https://github.com/afc96/cti-release-workbench/actions/workflows/verify.yml) · [Development pilot](evidence/M3-pilot-summary.json) · [Research status](#research-status-and-roadmap)
+
 ## Try the example
 
 The built-in case contains this fictional observation:
