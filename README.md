@@ -72,7 +72,7 @@ python -m cti_workbench score "$run_dir/candidate.json" fixtures/scorer/d01-answ
 make verify
 ```
 
-The example score reports whether the recipient recovers the expected blocking domain. The verification target runs the Python unit tests, checks that the example and score reproduce, and type-checks and builds the web client. GitHub Actions is configured to run the same target.
+The example score reports whether the recipient recovers the expected blocking domain. The verification target runs the Python unit tests, checks that the example and score reproduce, and type-checks and builds the web client. The [12 December 2026 verification run](https://github.com/afc96/cti-release-workbench/actions/runs/48969486260) passed 25 Python tests, reproduced the example and built the web client. These checks establish repeatability for the included examples. The held-out evaluation is still pending.
 
 ## Research status and roadmap
 
@@ -87,7 +87,7 @@ The current profile covers a bounded set of fictional STIX inputs. The default E
 
 ## Contributing and licensing
 
-See the [contribution guide](CONTRIBUTING.md) for checks and synthetic fixture conventions. The [licensing notice](LICENSING.md) records the proposed licence and its approval status.
+Review the [security and data handling notes](SECURITY.md) before sharing an example. See the [contribution guide](CONTRIBUTING.md) for checks and synthetic fixture conventions. The [licensing notice](LICENSING.md) records the proposed licence and its approval status.
 
 ## Before committing
 
