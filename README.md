@@ -88,3 +88,7 @@ The current profile covers a bounded set of fictional STIX inputs. The default E
 ## Contributing and licensing
 
 See the [contribution guide](CONTRIBUTING.md) for checks and synthetic fixture conventions. The [licensing notice](LICENSING.md) records the proposed licence and its approval status.
+
+## Before committing
+
+Stage the files you intend to commit and run `python3 tools/check_index.py` from the repository root. The check reads the Git index and flags local environment files, cookie jars, logs, uploads and common literal mail password settings. CI runs the same check on checkout. Review the staged diff separately for sensitive content in other formats and use a dedicated secret scanner for history.
